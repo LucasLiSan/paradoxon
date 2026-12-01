@@ -1,0 +1,125 @@
+{
+  "versao": 1,
+  "contato": {
+    "whatsapp": "",
+    "email": "",
+    "mensagem": "Olá! Tenho interesse no equipamento {codigo} — {nome}. Gostaria de mais informações."
+  },
+  "equipamentos": [
+    {
+      "codigo": "PXN-RNW-001",
+      "publicado": false,
+      "status": "a_venda",
+      "categoria": "notebook",
+      "nome": "Notebook recondicionado — modelo a definir",
+      "descricaoCurta": "Equipamento em preparação. Informações e fotografias serão publicadas após a revisão técnica.",
+      "descricaoCompleta": "",
+      "preco": null,
+      "moeda": "BRL",
+      "imagens": [],
+      "fabricante": "",
+      "modelo": "",
+      "anoFabricacao": null,
+      "condicao": {
+        "estadoEstetico": "",
+        "estadoFuncional": "",
+        "marcasDeUso": [],
+        "procedimentosRealizados": [],
+        "testesRealizados": [],
+        "acessoriosInclusos": [],
+        "observacoes": ""
+      },
+      "tela": {
+        "tamanhoPolegadas": null,
+        "resolucaoHorizontal": null,
+        "resolucaoVertical": null,
+        "tecnologia": "",
+        "taxaAtualizacaoHz": null,
+        "acabamento": "",
+        "touchscreen": null
+      },
+      "processador": {
+        "marca": "",
+        "modelo": "",
+        "nucleos": null,
+        "threads": null,
+        "frequenciaBaseGHz": null,
+        "frequenciaTurboGHz": null,
+        "geracao": ""
+      },
+      "memoria": {
+        "totalGB": null,
+        "tipo": "",
+        "frequenciaMHz": null,
+        "slotsTotais": null,
+        "slotsOcupados": null,
+        "maximoSuportadoGB": null,
+        "expansivel": null,
+        "upgradesPossiveis": []
+      },
+      "armazenamento": [
+        {
+          "tipo": "SSD",
+          "marca": "",
+          "modelo": "",
+          "capacidadeGB": null,
+          "interface": "",
+          "leituraMBs": null,
+          "gravacaoMBs": null
+        }
+      ],
+      "placaMae": {
+        "fabricante": "",
+        "modelo": "",
+        "chipset": "",
+        "formato": "",
+        "biosUEFI": ""
+      },
+      "graficos": {
+        "integrada": "",
+        "dedicada": "",
+        "vramGB": null
+      },
+      "bateria": {
+        "saudePercentual": null,
+        "autonomiaEstimadaHoras": null,
+        "observacoes": ""
+      },
+      "conectividade": {
+        "wifi": "",
+        "bluetooth": "",
+        "ethernet": ""
+      },
+      "portas": [],
+      "webcam": "",
+      "audio": "",
+      "teclado": {
+        "layout": "",
+        "retroiluminado": null
+      },
+      "sistemaOperacional": {
+        "nome": "",
+        "versao": "",
+        "licenca": ""
+      },
+      "aplicativosInstalados": [],
+      "upgrades": {
+        "ram": [],
+        "armazenamento": [],
+        "outros": []
+      },
+      "dimensoes": {
+        "larguraMm": null,
+        "profundidadeMm": null,
+        "espessuraMm": null,
+        "pesoKg": null
+      },
+      "garantia": {
+        "prazoDias": null,
+        "descricao": ""
+      },
+      "dataRevisao": "",
+      "observacoes": ""
+    }
+  ]
+}
