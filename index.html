@@ -17,7 +17,9 @@
       <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
       <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Manrope:wght@300;400;500;600&display=swap" rel="stylesheet">
       <link rel="stylesheet" href="./css/style.css">
+      <link rel="stylesheet" href="./css/renew.css">
       <script src="./js/main.js" defer></script>
+      <script src="./js/renew.js" defer></script>
       <title>PARADOXON | Independent Technology Ecosystem</title>
       <script type="application/ld+json">
         {
@@ -48,9 +50,10 @@
             <a href="#filosofia">Filosofia</a>
             <a href="#ecossistema">Ecossistema</a>
             <a href="#atuacao">Atuação</a>
+            <a href="#renew">Renew</a>
             <a href="#manifesto">Manifesto</a>
             <a href="#contato">Contato</a>
-            <a class="nav-cta" href="#ecossistema">Explorar Paradoxon</a>
+            <a class="nav-cta" href="#renew">Ver equipamentos</a>
           </nav>
         </div>
       </header>
@@ -194,7 +197,8 @@
                 <span class="division-code">04 / PRD</span>
                 <h3>PARADOXON <em>Products</em></h3>
                 <p class="division-lead">Produtos e plataformas próprias.</p>
-                <p>Criação, desenvolvimento e evolução de produtos digitais e tecnológicos concebidos dentro do próprio ecossistema.</p>
+                <p>Criação e evolução de produtos próprios, além de equipamentos recondicionados por meio da linha Renew.</p>
+                <p><a href="#renew">Explorar Renew ↗</a></p>
               </article>
               <article class="division division-5 reveal">
                 <span class="division-code">05 / INT</span>
@@ -238,6 +242,35 @@
               </article>
             </div>
             <p class="fields-note reveal">Campos abertos à investigação e à integração dentro do ecossistema — não limites definitivos de atuação.</p>
+          </div>
+        </section>
+        <section class="renew section" id="renew" aria-labelledby="renew-title">
+          <div class="shell">
+            <p class="eyebrow">04 / PRD · Renew <span>PXN / RNW</span></p>
+            <div class="renew-intro">
+              <h2 class="section-title" id="renew-title">UMA NOVA VIDA.<br><em>MAIS POSSIBILIDADES.</em></h2>
+              <p>PARADOXON Renew — equipamentos recuperados, revisados e documentados com transparência. Cada unidade possui um código próprio, histórico de intervenção e ficha técnica individual.</p>
+            </div>
+            <nav class="renew-subnav" aria-label="Submenu de equipamentos">
+              <a href="#catalogo">Catálogo</a><a href="#renew-processo">Nosso processo</a><a href="#renew-faq">Informações</a>
+            </nav>
+            <div id="catalogo">
+              <div class="renew-controls" id="renew-filter-wrap">
+                <label for="renew-filter">Filtrar por disponibilidade</label>
+                <select id="renew-filter"><option value="todos">Todos</option><option value="a_venda">À venda</option><option value="vendido">Vendidos</option></select>
+              </div>
+              <p id="renew-feedback" class="renew-feedback" role="status" aria-live="polite">Carregando catálogo…</p>
+              <div id="renew-grid" class="renew-grid" aria-label="Equipamentos"></div>
+              <div id="renew-detail" class="renew-detail" hidden aria-label="Detalhes do equipamento"></div>
+            </div>
+            <div class="renew-teaser" id="renew-processo">
+              <div><strong>Revisão documentada.</strong><p>Inspeção, limpeza, testes, eventuais reparos e upgrades específicos de cada unidade, descritos na ficha técnica.</p></div>
+              <a class="button button-secondary" href="#catalogo">Ver equipamentos ↗</a>
+            </div>
+            <div class="renew-teaser" id="renew-faq">
+              <div><strong>Informações antes da compra.</strong><p>Confira sempre a condição, os acessórios, a bateria, o sistema, os componentes e as condições de garantia reais de cada equipamento.</p></div>
+              <a class="button button-secondary" href="#contato">Contato institucional ↗</a>
+            </div>
           </div>
         </section>
         <section class="approach section" id="abordagem" aria-labelledby="approach-title">
@@ -326,12 +359,12 @@
             <div>
               <h2>Navegação</h2>
               <a href="#filosofia">Filosofia</a><a href="#ecossistema">Ecossistema</a>
-              <a href="#atuacao">Atuação</a><a href="#manifesto">Manifesto</a>
+              <a href="#atuacao">Atuação</a><a href="#renew">Renew / Equipamentos</a><a href="#manifesto">Manifesto</a>
             </div>
             <div>
               <h2>Ecossistema</h2>
               <span>Systems</span><span>Labs</span><span>Automation</span>
-              <span>Products</span><span>Intelligence</span>
+              <span>Products / Renew</span><span>Intelligence</span>
             </div>
             <div>
               <h2>Conexões</h2>
