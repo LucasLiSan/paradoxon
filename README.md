@@ -86,3 +86,16 @@ Todos os caminhos da página são relativos, portanto funcionam tanto em domíni
 - Teste em 320, 375, 768, 1366 e 1920 pixels.
 - Verifique navegação por teclado, foco visível e modo `prefers-reduced-motion`.
 - Não adicione dados institucionais, certificações, clientes ou canais que não tenham sido confirmados.
+
+## PARADOXON Renew — catálogo público
+
+A linha **04 / PRD · Renew** integra o recondicionamento de notebooks e futuros equipamentos à divisão Products.
+
+- Catálogo e navegação: seção `#renew`, submenu `#catalogo` e fichas individuais `#equipamento=PXN-RNW-001`.
+- Dados: `data/equipamentos.json` (JSON público estático); visualização: `js/renew.js` e `css/renew.css`.
+- Identificador sequencial por unidade: `PXN-RNW-001`, `PXN-RNW-002` etc.
+- Status: `a_venda` ou `vendido`; vendido desativa o contato. `publicado: false` oculta os dados incompletos.
+- Contato: configurar `contato.whatsapp` ou `contato.email` dentro do JSON.
+- **Guia completo de preenchimento e publicação:** [`docs/renew.md`](docs/renew.md).
+
+Para carregar o JSON em desenvolvimento, sirva o site via HTTP (`python -m http.server 8000`), em vez de abrir `file://`.

@@ -1,0 +1,48 @@
+
+/* PARADOXON Renew — catálogo de equipamentos recondicionados */
+.renew {background:linear-gradient(145deg,#211927,#17151d 62%);border-block:1px solid var(--line)}
+.renew-intro{display:grid;grid-template-columns:1.2fr 0.8fr;gap:3rem;align-items:end;margin-bottom:3rem}
+.renew-intro>p:last-child{max-width:34rem;color:var(--ivory-soft)}
+.renew-subnav{display:flex;gap:.75rem;flex-wrap:wrap;margin:2rem 0 3rem}
+.renew-subnav a{padding:.55rem .85rem;border:1px solid var(--line-strong);font-size:.72rem;letter-spacing:.08em}
+.renew-subnav a:hover{border-color:var(--magenta)}
+.renew-controls{display:flex;justify-content:space-between;gap:1rem;align-items:center;margin-bottom:1.5rem}
+.renew-controls label{color:var(--mineral);font-size:.78rem}
+.renew-controls select{background:var(--graphite);border:1px solid var(--line-strong);padding:.7rem;color:var(--ivory);font:inherit}
+.renew-feedback{color:var(--mineral);font-size:.82rem;margin-bottom:1.4rem}
+.renew-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,19rem),1fr));gap:1.5rem}
+.renew-card{border:1px solid var(--line-strong);background:#1c1822;display:flex;flex-direction:column;min-width:0}
+.renew-photo-link,.renew-detail-image{display:block;aspect-ratio:16/10;background:#2b2332;overflow:hidden}
+.renew-photo{width:100%;height:100%;object-fit:cover}
+.renew-placeholder{width:100%;height:100%;min-height:12rem;display:grid;place-items:center;color:var(--mineral);font-family:var(--font-display);font-size:2rem;letter-spacing:.1em;background:radial-gradient(circle at 70% 30%,rgba(177,60,130,.18),transparent 50%),#211b2a}
+.renew-card-body{padding:1.6rem;display:flex;flex-direction:column;flex:1;gap:1rem}
+.renew-meta{display:flex;align-items:center;justify-content:space-between;gap:.5rem;color:var(--mineral);font-size:.7rem;letter-spacing:.08em}
+.renew-status{display:inline-block;color:var(--ivory);border:1px solid var(--magenta);padding:.2rem .55rem;white-space:nowrap;font-size:.72rem}
+.renew-status.sold{color:var(--mineral);border-color:var(--line-strong)}
+.renew-card h3{font-family:var(--font-display);font-size:2rem;line-height:1.05;font-weight:400;margin:0}
+.renew-card p{color:var(--ivory-soft);font-size:.86rem;margin:0;flex:1}
+.renew-price{font-family:var(--font-display);font-size:1.7rem;font-weight:400}
+.renew-buttons{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:auto}
+.renew-action{flex:1;min-width:10rem;gap:.5rem;text-align:center}
+button.renew-action:disabled{opacity:.45;cursor:not-allowed}
+.renew-detail[hidden],.renew-grid[hidden],.renew-controls[hidden]{display:none}
+.renew-back{display:inline-block;color:var(--mineral);margin:0 0 2rem}
+.renew-back:hover{color:var(--ivory)}
+.renew-detail-head{max-width:52rem;margin-bottom:2rem}
+.renew-detail-head>p:last-child{color:var(--ivory-soft)}
+.renew-detail-hero{display:grid;grid-template-columns:1.4fr .6fr;gap:2rem}
+.renew-detail-image{aspect-ratio:16/9}
+.renew-detail-aside{display:flex;flex-direction:column;gap:1.2rem;align-items:flex-start;padding:1.5rem;border:1px solid var(--line-strong);justify-content:center}
+.renew-gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(12rem,1fr));gap:1rem;margin-top:1rem}
+.renew-gallery img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.renew-spec-section{margin:2.8rem 0;border-top:1px solid var(--line)}
+.renew-spec-section h3{font-family:var(--font-display);font-size:2rem;font-weight:400;margin:1rem 0}
+.renew-spec-section h4{font-weight:500}
+.renew-spec-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,22rem),1fr));gap:0 2.5rem;margin:0}
+.renew-spec-row{display:grid;grid-template-columns:minmax(7rem,.8fr) 1.2fr;gap:1rem;padding:.75rem 0;border-bottom:1px solid var(--line);font-size:.85rem}
+.renew-spec-row dt{color:var(--mineral)}.renew-spec-row dd{margin:0;overflow-wrap:anywhere}
+.renew-notes{color:var(--ivory-soft)}
+.renew-teaser{display:flex;flex-wrap:wrap;gap:2rem;justify-content:space-between;align-items:center;margin-top:2rem;padding:1.7rem;border:1px solid var(--line-strong)}
+.renew-teaser p{margin:.3rem 0 0;color:var(--mineral)}
+@media(max-width:980px){.renew-intro,.renew-detail-hero{grid-template-columns:1fr}}
+@media(max-width:680px){.renew-controls{align-items:flex-start;flex-direction:column}.renew-buttons{flex-direction:column}.renew-action{width:100%}}
