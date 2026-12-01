@@ -17,6 +17,7 @@ const backToTop = document.querySelector(".back-to-top");
 const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
 const closeMenu = () => {
+  if (!menuToggle || !navigation) return;
   menuToggle.setAttribute("aria-expanded", "false");
   menuToggle.setAttribute("aria-label", "Abrir menu");
   navigation.classList.remove("is-open");
