@@ -124,7 +124,8 @@
     document.getElementById("renew").scrollIntoView({behavior:"auto",block:"start"});
   };
   const route = () => {
-    const hash=decodeURIComponent(location.hash);
+    let hash;
+    try { hash=decodeURIComponent(location.hash); } catch { hash=location.hash; }
     if(hash.startsWith("#equipamento=")){
       const item=items.find(x=>x.codigo===hash.slice("#equipamento=".length));
       if(item){showDetail(item);return;}
