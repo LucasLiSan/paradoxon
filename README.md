@@ -89,7 +89,7 @@ Todos os caminhos da página são relativos, portanto funcionam tanto em domíni
 
 ## PARADOXON Renew — catálogo público
 
-A linha **04 / PRD · Renew** integra o recondicionamento de notebooks e futuros equipamentos à divisão Products.
+A linha **02 / PRD · Renew** integra o recondicionamento de notebooks e futuros equipamentos à divisão Products.
 
 - Catálogo e navegação: seção `#renew`, submenu `#catalogo` e fichas individuais `#equipamento=PXN-RNW-001`.
 - Dados: `data/equipamentos.json` (JSON público estático); visualização: `js/renew.js` e `css/renew.css`.
