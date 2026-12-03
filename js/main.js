@@ -34,7 +34,7 @@ menuToggle.addEventListener("click", () => {
   if (!isOpen) navigation.querySelector("a")?.focus();
 });
 
-navLinks.forEach((link) => link.addEventListener("click", closeMenu));
+navigation.querySelectorAll("a").forEach((link) => link.addEventListener("click", closeMenu));
 
 document.addEventListener("keydown", (event) => {
   if (event.key === "Escape") {
